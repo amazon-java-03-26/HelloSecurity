@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: new-security-demo
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/security_demo_db0326
+    username: root
+    password: ${MYSQL_ROOT_PASSWORD}
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+
+    show-sql: true
+
+  web:
+    error:
+      include-stacktrace: never
+
